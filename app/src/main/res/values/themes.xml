@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="Base.Theme.StudentDatabaseApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">#003B46</item>
+
+        <!-- Control status bar text/icons -->
+        <!-- false = light icons (for dark background like #004D40) -->
+        <!-- true = dark icons (for light background) -->
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="Theme.StudentDatabaseApp" parent="Base.Theme.StudentDatabaseApp" />
+
+</resources>

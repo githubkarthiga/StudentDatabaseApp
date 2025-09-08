@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_green">#1F5B56</color>
+    <color name="bg_light">#B2DFDB</color>        <!-- outer background -->
+    <color name="card_white">#FFFFFF</color>      <!-- white card area -->
+    <color name="teal_dark">#00695C</color>       <!-- login button background -->
+    <color name="teal_text">#003B46</color>       <!-- title, link text -->
+    <color name="hint_gray">#757575</color>       <!-- EditText hint -->
+
+
+</resources>
